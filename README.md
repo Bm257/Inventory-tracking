@@ -83,9 +83,9 @@ A **fully compiled version of the application** is available in the **Releases s
 
 ---
 
-## 👨‍💻 Author
 
-**Ali Zubair Shah**
+
+
 
 * GitHub: https://github.com/your-github-username
 * LinkedIn: https://linkedin.com/in/your-linkedin
